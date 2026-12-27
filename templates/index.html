@@ -1,0 +1,19 @@
+<!doctype html>
+<title>Data Dashboard</title>
+<link rel="stylesheet" href="/static/style.css">
+<main>
+  <h1>Lewisville Weather</h1>
+  <div class="cards">
+    <div class="card">Now<div class="value">{{ temps[-1] }}°F</div></div>
+    <div class="card">High<div class="value">{{ high }}°F</div></div>
+    <div class="card">Low<div class="value">{{ low }}°F</div></div>
+    <div class="card">Average<div class="value">{{ average }}°F</div></div>
+  </div>
+  <div class="card"><canvas id="chart"></canvas></div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+  const times = {{ times | tojson }};
+  const temps = {{ temps | tojson }};
+</script>
+<script src="/static/chart.js"></script>
