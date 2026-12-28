@@ -10,10 +10,14 @@
     <div class="card">Average<div class="value">{{ average }}°F</div></div>
   </div>
   <div class="card"><canvas id="chart"></canvas></div>
+<h1>SPY Daily Close</h1>
+<div class="card"><canvas id="market"></canvas></div>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script>
   const times = {{ times | tojson }};
   const temps = {{ temps | tojson }};
+  const dates = {{ dates | tojson }};
+  const closes = {{ closes | tojson }};
 </script>
 <script src="/static/chart.js"></script>
